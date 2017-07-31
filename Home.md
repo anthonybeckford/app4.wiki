@@ -19,7 +19,7 @@ The below file must be created on local  (no env specification) if it does not e
 * php artisan migrate
 * php artisan db:seed --class=ResourcesTableSeeder
 
-####Security Info
+#### Security Info
 Only a logged in and paid member will have access to the 'Paid Members Only' section of the site. This area of the site will give access to protected images. The user model has the business logic which enforces this.
 
 The 'precious' members only images are protected and not visible from the public directory.  The protected image directory is setup in the root directory of Laravel.  
